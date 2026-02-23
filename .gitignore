@@ -1,5 +1,7 @@
 # Compiled class file
-*.class
+*.class.222
+/. xxx22
+
 
 # Log file
 *.log
